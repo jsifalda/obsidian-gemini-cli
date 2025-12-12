@@ -1,0 +1,44 @@
+# Process articles/videos into resource notes with key insights
+
+description = "Process articles/videos into resource notes with key insights"
+
+prompt = """
+Process external resources into vault knowledge:
+
+**CRITICAL - File Management:**
+- **Search existing topics FIRST** - Check if resource or similar content already exists
+- **Prefer editing existing** - If related topic exists, add resource insights there
+- **Create new resource note ONLY if** genuinely new content not already captured
+- Fast parallel searches - batch Grep operations to scan vault quickly
+
+1. **Get the resource** (URL, article, video link)
+2. **Extract key insights**:
+   - Main thesis/argument
+   - Key takeaways (3-5 bullets)
+   - Notable quotes or data points
+3. **Create resource note** in `Resources/` with:
+   - Source metadata (title, author, date, URL)
+   - Summary (2-3 sentences MAX)
+   - Key insights (bullets, not paragraphs)
+   - **Critical: Link to 3-5 related topics** using [[wiki links]]
+4. **Update related topics** - Add backlinks from relevant Topics/ notes
+
+**Resource types:**
+- Articles → Extract core argument + evidence
+- Videos → Key timestamps + main points
+- Podcasts → Notable quotes + insights
+- Books → Chapter summaries + key concepts
+
+**Style:**
+- Capture essence, not everything
+- Dense with [[connections]]
+- Actionable insights over summaries
+- Link to existing vault knowledge aggressively
+
+**CRITICAL Linking Rule:**
+- **ANY noun → [[wiki link]]** - People, concepts, tools, companies
+- **ANY year → [[wiki link]]** - [[2025]], [[2024]], etc.
+- Create topic note if important noun doesn't exist yet
+- More links = better graph connectivity
+"""
+

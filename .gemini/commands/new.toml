@@ -1,7 +1,8 @@
----
-description: Create a new topic with proper title, concise content, and smart linking
----
+# Create a new topic with proper title, concise content, and smart linking
 
+description = "Create a new topic with proper title, concise content, and smart linking"
+
+prompt = """
 Create a new topic note in `Topics/` folder:
 
 **CRITICAL - Before Creating:**
@@ -31,3 +32,5 @@ Create a new topic note in `Topics/` folder:
 - Create topic note if important noun doesn't exist yet
 - Examples: [[Project]], [[Technology]], [[Cloud Service]], [[Protocol]], [[Development]], [[2025]]
 - Don't overthink - more links = better graph connectivity
+"""
+

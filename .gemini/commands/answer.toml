@@ -1,7 +1,8 @@
----
-description: Answer questions using vault knowledge - short, concise, linked
----
+# Answer questions using vault knowledge - short, concise, linked
 
+description = "Answer questions using vault knowledge - short, concise, linked"
+
+prompt = """
 Answer from existing vault knowledge:
 
 **CRITICAL - Search First:**
@@ -33,3 +34,5 @@ Answer from existing vault knowledge:
 
 **Style:**
 Direct, minimal, linked. Think: "What's the essential answer + where to learn more?"
+"""
+

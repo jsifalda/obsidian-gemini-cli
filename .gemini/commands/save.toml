@@ -1,0 +1,38 @@
+# Git sync - stage, commit with smart message, push
+
+description = "Git sync - stage, commit with smart message, push"
+
+prompt = """
+Git sync workflow for vault:
+
+1. **Check status** - See what's changed
+2. **Stage all changes** - `git add .`
+3. **Generate commit message** based on changes:
+   - Look at modified/added files
+   - Create concise, descriptive message
+   - Format: "type: brief description"
+   - Types: add, update, daily, research, organize
+4. **Commit and push** - Sync to remote
+
+**Commit message examples:**
+- "daily: log for 2025-01-15"
+- "add: new topic on [[Concept Name]]"
+- "update: expanded [[Topic]] with research"
+- "research: [[Topic]] findings"
+- "organize: restructured MOCs"
+
+**Workflow:**
+```bash
+git status
+git add .
+git commit -m "generated message"
+git push
+```
+
+**Style:**
+- Lowercase commit messages
+- Brief but descriptive
+- Reference main topics changed with [[links]] in message
+- No verbose explanations
+"""
+

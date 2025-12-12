@@ -1,0 +1,58 @@
+# Manage tasks in todo.md - add, complete, review
+
+description = "Manage tasks in todo.md - add, complete, review"
+
+prompt = """
+Task management in `todo.md`:
+
+**CRITICAL - File Management:**
+- **Read todo.md FIRST** - Always check current state before any changes
+- **Search related topics** - Link tasks to relevant Topics/ notes
+- **Update existing tasks** - Don't duplicate, modify existing entries
+- Fast operations - read once, update efficiently
+
+**Operations:**
+
+1. **Add task**:
+   - Add to appropriate section in todo.md
+   - Format: `- [ ] Task description [[Related Topic]]`
+   - Include [[wiki links]] to related topics
+   - Add due date if mentioned: `- [ ] Task @due(2025-01-20)`
+
+2. **Complete task**:
+   - Change `- [ ]` to `- [x]`
+   - Add completion note if relevant
+   - Move to "Completed" section if exists
+
+3. **Review tasks**:
+   - List current open tasks
+   - Highlight overdue items
+   - Suggest prioritization
+
+4. **Organize**:
+   - Group by project/topic
+   - Reorder by priority
+   - Archive old completed tasks
+
+**Task format:**
+```markdown
+## Active
+- [ ] Task description [[Related Topic]] @due(date)
+- [ ] Another task [[Project]]
+
+## Completed
+- [x] Done task [[Topic]] ✓ 2025-01-15
+```
+
+**Style:**
+- Brief task descriptions
+- Always link to related topics
+- Use dates for time-sensitive items
+- Keep todo.md clean and organized
+
+**CRITICAL Linking Rule:**
+- **ANY noun in task → [[wiki link]]**
+- Link to projects, people, concepts mentioned
+- Create topic note if important noun doesn't exist
+"""
+

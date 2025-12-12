@@ -1,7 +1,8 @@
----
-description: Conversational daily logging with smart linking to vault topics
----
+# Conversational daily logging with smart linking to vault topics
 
+description = "Conversational daily logging with smart linking to vault topics"
+
+prompt = """
 Interactive daily note capture:
 
 **CRITICAL - File Management:**
@@ -40,3 +41,5 @@ Interactive daily note capture:
 - Create topic note if important noun doesn't exist yet
 - Examples: [[Project Name]], [[Person Name]], [[Concept]], [[Tool Name]], [[Strategy]], [[2025]]
 - Don't overthink - more links = better graph connectivity
+"""
+

@@ -1,7 +1,8 @@
----
-description: Creative brainstorming using vault knowledge to spark new ideas
----
+# Creative brainstorming using vault knowledge to spark new ideas
 
+description = "Creative brainstorming using vault knowledge to spark new ideas"
+
+prompt = """
 Brainstorm mode with vault-powered creativity:
 
 **CRITICAL - File Management:**
@@ -33,3 +34,5 @@ Brainstorm mode with vault-powered creativity:
 - Link everything with [[wiki links]]
 - Collaborative, conversational tone
 - Short exchanges, not essays
+"""
+

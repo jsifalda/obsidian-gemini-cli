@@ -1,6 +1,6 @@
-# CLAUDE.md
+# GEMINI.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to Gemini CLI when working with code in this repository.
 
 ## Repository Context
 
@@ -11,6 +11,7 @@ This is **[Your full name]'s personal Obsidian vault** - a second brain knowledg
 ## Vault Architecture
 
 **Folder Structure Philosophy:**
+
 - **Minimal hierarchy** - Designed for maximum network connectivity and graph view insights
 - **Flat Topics folder** - All topics live at root level (no subfolders) to maximize cross-linking
 - **Link-first thinking** - Everything connects via `[[wiki links]]`, not folder organization
@@ -25,12 +26,14 @@ Templates/     → Note templates for consistency
 ## Key Obsidian Configuration
 
 **Daily Notes Settings** (`.obsidian/daily-notes.json`):
+
 - Auto-creates in `Daily Notes/` folder
 - Uses `Templates/Daily Note` template
 - Date format: `YYYY-MM-DD`
 - Template variables: `{{date}}`, `{{date:YYYY-MM-DD}}`
 
 **Template System:**
+
 - `Daily Note.md` - Sections: Today's Focus, Notes & Thoughts, Ideas & Insights, Connections, Quick Capture
 - `Topic.md` - Sections: Core Idea, Details & Context, Related Topics, Insights & Questions, Sources & References
 - Both templates include frontmatter with tags and metadata
@@ -46,6 +49,7 @@ Templates/     → Note templates for consistency
 **Preserve template structure** - When creating new templates or modifying existing ones, maintain the frontmatter format and section headers that enable consistent note-taking.
 
 **Respect the networked thinking model:**
+
 - Topics should be atomic (one main idea per note)
 - MOCs are for connecting multiple topics into themes
 - Daily notes link to topics and MOCs, not the other way around
@@ -53,18 +57,21 @@ Templates/     → Note templates for consistency
 ### When Creating New Notes
 
 **Daily Notes:**
+
 - Only create in `Daily Notes/` folder
 - Always use YYYY-MM-DD format
 - Apply Daily Note template
 - Include links to relevant topics and MOCs in the Connections section
 
 **Topic Notes:**
+
 - Only create in `Topics/` folder (root level, never nested)
 - Apply Topic template
 - Fill in "Related Topics" section with `[[links]]` to build graph
 - Keep each topic focused on a single concept
 
 **MOC Notes:**
+
 - Create in `MOCs/` folder
 - These are "hub" notes - should contain many `[[links]]` to related topics
 - Group by theme (e.g., Leadership)
@@ -73,15 +80,18 @@ Templates/     → Note templates for consistency
 ### Context-Specific Guidance
 
 **This is a personal vault for [Your Full Name]:**
+
 - Maintain professional but personal tone in templates
 - Reference his roles
 
 **Graph View Optimization:**
+
 - The entire architecture prioritizes graph connectivity
 - Avoid creating isolated notes - always link to at least 2-3 other notes
 - When refactoring or improving structure, preserve/enhance linking patterns
 
 **Metadata Standards:**
+
 - Daily notes: `tags: [daily]`, `date:` frontmatter
 - Topics: `tags: [topic]`, `status: developing`, `created:` frontmatter
 - MOCs: `tags: [moc, index]` frontmatter
@@ -95,6 +105,7 @@ Templates/     → Note templates for consistency
 ## My Personal Preferences
 
 ### Content Style
+
 - **ULTRA SHORT AND CONCISE** - Prefer brevity over lengthy explanations
 - **Concision > Grammar** - Broken sentences, fragments, abbreviations all OK if shorter
 - **Bullet points** - Use bullets liberally, avoid long paragraphs
@@ -105,11 +116,13 @@ Templates/     → Note templates for consistency
 - **EXCEPTION**: Only write long-form when content is for external use (emails, docs to send, presentations)
 
 ### Daily Note Workflow
+
 - **Connections go in Topics** - All `[[links]]` in Connections section must point to topic notes
 - **Create topics liberally** - When mentioning people, projects, concepts → create topic note
 - **Interlink heavily** - Build dense network of connections between notes
 
 ### Topic Note Standards
+
 - **EXTREME BREVITY** - 1-2 liners minimum, short bullets preferred, NO LONG SECTIONS
 - **Break down everything** - If section has >5 bullets, too long
 - **Fragments OK** - "SEO pages auto-gen" > "This involves automatically generating SEO pages"
@@ -119,6 +132,7 @@ Templates/     → Note templates for consistency
 - Status: `developing` for active topics
 
 ### CRITICAL Linking Philosophy
+
 - **ANY noun → [[wiki link]]** - If you write any word that is a noun (person, place, thing, concept), wrap it in `[[ ]]`
 - **ANY year → [[wiki link]]** - Years (2025, 2024, etc.) also get links: [[2025]], [[2024]]
 - Don't overthink - more links = better graph connectivity
