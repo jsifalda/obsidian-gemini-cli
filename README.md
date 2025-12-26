@@ -273,29 +273,9 @@ Feel free to:
 
 ## About the Creator
 
-Created by **Ashish Kulkarni**, Founder & CEO of [Platoona](https://platoona.com).
-
-**Platoona** is an AI-powered workspace where you can assemble teams of specialized AI agents, collaborate with them in real-time, automate workflows, and manage everything on an intelligent Kanban board. Think of it as your AI workforce management platform - bringing together multiple AI agents with different capabilities to tackle complex projects and streamline your work.
+Created by **@jsifalda**, [Indie Dev Hacker](https://jsifalda.link/lBFXnYw), on [X/Twitter](https://x.com/jsifalda).
 
 This template emerged from building personal knowledge management workflows integrated with AI tools like Gemini CLI to maximize productivity and networked thinking.
-
-## Migration Notes (from Claude Code)
-
-This template was converted from Claude Code to Gemini CLI. Key differences:
-
-### Command Format Changes
-
-| Claude Code              | Gemini CLI                |
-| ------------------------ | ------------------------- |
-| `.claude/commands/*.md`  | `.gemini/commands/*.toml` |
-| YAML frontmatter         | TOML format               |
-| `CLAUDE.md` context file | `GEMINI.md` context file  |
-
-### Gemini CLI Specific Features
-
-- **File injection**: Use `@{path/to/file}` to include file contents in prompts
-- **Shell command injection**: Use `!{command}` to include command output
-- **Arguments**: Use `{{args}}` placeholder for command arguments
 
 ### Feature Parity Notes
 
